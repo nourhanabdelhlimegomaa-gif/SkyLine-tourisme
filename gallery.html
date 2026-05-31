@@ -1,0 +1,125 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyLine Travel | المعرض</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="loading-screen"><div class="loader-logo">Sky<span>Line</span></div><i class="fas fa-plane loader-plane"></i><div class="loader-bar"><div class="loader-bar-fill"></div></div></div>
+  <div class="cursor-dot"></div><div class="cursor-ring"></div>
+  <nav class="navbar navbar-expand-lg navbar-skyline fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Sky<span class="brand-gold">Line</span></a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarMain"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="nav_home">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html" data-i18n="nav_about">من نحن</a></li>
+          <li class="nav-item"><a class="nav-link" href="destinations.html" data-i18n="nav_destinations">الوجهات</a></li>
+          <li class="nav-item"><a class="nav-link" href="packages.html" data-i18n="nav_packages">الباقات</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html" data-i18n="nav_services">الخدمات</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gallery.html" data-i18n="nav_gallery">المعرض</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html" data-i18n="nav_blog">المدونة</a></li>
+          <li class="nav-item"><a class="nav-link" href="booking.html" data-i18n="nav_booking">الحجز</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav_contact">تواصل</a></li>
+        </ul>
+        <div class="nav-controls"><button class="btn-control" id="lang-toggle">EN</button><button class="btn-control" id="theme-toggle"><i class="fas fa-moon"></i></button></div>
+      </div>
+    </div>
+  </nav>
+  <header class="page-header">
+    <div class="container text-center">
+      <h1 data-i18n="page_gallery">معرض الصور</h1>
+      <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html" data-i18n="breadcrumb_home">الرئيسية</a></li><li class="breadcrumb-item active" data-i18n="nav_gallery">المعرض</li></ol></nav>
+    </div>
+  </header>
+
+  <!-- Gallery -->
+  <section>
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="section-title" data-i18n="sec_gallery">معرض الصور</h2>
+        <p class="section-subtitle" data-i18n="sec_gallery_sub">لحظات لا تُنسى</p>
+      </div>
+      <div class="gallery-grid" data-aos="fade-up">
+        <div class="gallery-item"><img src="assets/images/travel.jpg" data-skyline-img="travel" alt="Travel"><span class="gallery-icon"><i class="fas fa-search-plus"></i></span></div>
+        <div class="gallery-item"><img src="assets/images/beach.jpg" data-skyline-img="beach" alt="Beach"><span class="gallery-icon"><i class="fas fa-search-plus"></i></span></div>
+        <div class="gallery-item"><img src="assets/images/lake.jpg" data-skyline-img="lake" alt="Lake"><span class="gallery-icon"><i class="fas fa-search-plus"></i></span></div>
+        <div class="gallery-item"><img src="assets/images/road.jpg" data-skyline-img="road" alt="Road"><span class="gallery-icon"><i class="fas fa-search-plus"></i></span></div>
+        <div class="gallery-item"><img src="assets/images/mountain.jpg" data-skyline-img="mountain" alt="Mountain"><span class="gallery-icon"><i class="fas fa-search-plus"></i></span></div>
+        <div class="gallery-item"><img src="assets/images/dubai.jpg" data-skyline-img="dubai" alt="Dubai"><span class="gallery-icon"><i class="fas fa-search-plus"></i></span></div>
+        <div class="gallery-item"><img src="assets/images/paris.jpg" data-skyline-img="paris" alt="Paris"><span class="gallery-icon"><i class="fas fa-search-plus"></i></span></div>
+        <div class="gallery-item"><img src="assets/images/maldives.jpg" data-skyline-img="maldives" alt="Maldives"><span class="gallery-icon"><i class="fas fa-search-plus"></i></span></div>
+        <div class="gallery-item"><img src="assets/images/italy.jpg" data-skyline-img="italy" alt="Italy"><span class="gallery-icon"><i class="fas fa-search-plus"></i></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Videos -->
+  <section class="gradient-bg-section">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="section-title" data-i18n="sec_videos">فيديوهات سياحية</h2>
+        <p class="section-subtitle" data-i18n="sec_videos_sub">تجارب حقيقية</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in">
+          <div class="video-card" data-video="LXbDxXB2NPQ">
+            <img src="assets/images/travel.jpg" data-skyline-img="travel" alt="Video">
+            <div class="video-play-btn"><i class="fas fa-play"></i></div>
+            <span class="video-label" data-i18n="video_dest">الوجهات</span>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="50">
+          <div class="video-card" data-video="LXbDxXB2NPQ">
+            <img src="assets/images/road.jpg" data-skyline-img="road" alt="Video">
+            <div class="video-play-btn"><i class="fas fa-play"></i></div>
+            <span class="video-label" data-i18n="video_trips">الرحلات</span>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+          <div class="video-card" data-video="LXbDxXB2NPQ">
+            <img src="assets/images/luxury.jpg" alt="Video">
+            <div class="video-play-btn"><i class="fas fa-play"></i></div>
+            <span class="video-label" data-i18n="video_hotels">الفنادق</span>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="150">
+          <div class="video-card" data-video="LXbDxXB2NPQ">
+            <img src="assets/images/adventure.jpg" data-skyline-img="adventure" alt="Video">
+            <div class="video-play-btn"><i class="fas fa-play"></i></div>
+            <span class="video-label" data-i18n="video_activities">الأنشطة</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <button class="lightbox-close" aria-label="Close"><i class="fas fa-times"></i></button>
+    <img id="lightbox-img" src="assets/images/travel.jpg" alt="">
+  </div>
+
+  <!-- Video Modal -->
+  <div id="video-modal" class="video-modal">
+    <button class="lightbox-close video-modal-close" style="position:absolute;top:2rem;right:2rem"><i class="fas fa-times"></i></button>
+    <iframe id="video-iframe" allowfullscreen allow="autoplay"></iframe>
+  </div>
+
+  <footer class="footer-skyline"><div class="container"><div class="footer-bottom"><p data-i18n="footer_rights">حقوق محفوظة</p><p class="footer-credit"><span data-i18n="footer_designed_by">صمم بواسطة</span> <a href="https://taninss.com/" class="footer-credit-brand" target="_blank" rel="noopener noreferrer">Digital Dragon</a></p></div></div></footer>
+  <button id="scroll-top"><i class="fas fa-chevron-up"></i></button>
+  <a href="https://wa.me/966501234567" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/images-config.js"></script>
+  <script src="js/apply-images.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

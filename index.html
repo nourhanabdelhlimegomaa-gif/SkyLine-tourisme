@@ -1,0 +1,500 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkyLine Travel - شركة سياحة وسفر فاخرة. احجز رحلتك إلى أجمل الوجهات العالمية.">
+  <title>SkyLine Travel | الرئيسية</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-logo">Sky<span>Line</span> Travel</div>
+    <i class="fas fa-plane loader-plane"></i>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-skyline fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Sky<span class="brand-gold">Line</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html" data-i18n="nav_home">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html" data-i18n="nav_about">من نحن</a></li>
+          <li class="nav-item"><a class="nav-link" href="destinations.html" data-i18n="nav_destinations">الوجهات</a></li>
+          <li class="nav-item"><a class="nav-link" href="packages.html" data-i18n="nav_packages">الباقات</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html" data-i18n="nav_services">الخدمات</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html" data-i18n="nav_gallery">المعرض</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html" data-i18n="nav_blog">المدونة</a></li>
+          <li class="nav-item"><a class="nav-link" href="booking.html" data-i18n="nav_booking">الحجز</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav_contact">تواصل معنا</a></li>
+        </ul>
+        <div class="nav-controls">
+          <button class="btn-control" id="lang-toggle" aria-label="Toggle language">EN</button>
+          <button class="btn-control" id="theme-toggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="home">
+    <div class="hero-bg">
+      <div class="hero-bg-slide hero-bg-slide-1 active"></div>
+      <div class="hero-bg-slide hero-bg-slide-2"></div>
+      <div class="hero-bg-slide hero-bg-slide-3"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-shapes" aria-hidden="true">
+      <span class="hero-shape hero-shape-1"></span>
+      <span class="hero-shape hero-shape-2"></span>
+      <span class="hero-shape hero-shape-3"></span>
+    </div>
+    <canvas id="particles-canvas"></canvas>
+    <div class="container position-relative">
+      <div class="row align-items-center min-vh-100 py-5 g-4">
+        <div class="col-lg-7 hero-content" data-aos="fade-up" data-aos-duration="900">
+          <span class="hero-badge" data-i18n="hero_badge">✈ رحلتك تبدأ من هنا</span>
+          <h1 class="hero-title">
+            <span class="hero-title-line" data-i18n="hero_title">اكتشف العالم مع</span>
+            <span class="hero-brand" data-i18n="hero_brand">SkyLine Travel</span>
+          </h1>
+          <p class="hero-typed-wrap">
+            <span class="hero-typed-label" data-i18n="hero_typed_label">وجهتك القادمة:</span>
+            <span class="hero-typed-text"><span id="typed-destinations"></span></span>
+          </p>
+          <p class="hero-desc" data-i18n="hero_desc">نقدم لك تجارب سفر فاخرة لا تُنسى إلى أجمل الوجهات العالمية. احجز رحلتك القادمة بثقة وراحة.</p>
+          <div class="hero-features">
+            <div class="hero-feature"><i class="fas fa-shield-alt"></i><span data-i18n="hero_feat_secure">حجز آمن</span></div>
+            <div class="hero-feature"><i class="fas fa-headset"></i><span data-i18n="hero_feat_support">دعم 24/7</span></div>
+            <div class="hero-feature"><i class="fas fa-tags"></i><span data-i18n="hero_feat_price">أفضل الأسعار</span></div>
+          </div>
+          <div class="hero-buttons">
+            <a href="booking.html" class="btn btn-skyline btn-lg hero-btn-primary"><i class="fas fa-calendar-check me-2"></i><span data-i18n="hero_btn_book">احجز الآن</span></a>
+            <a href="contact.html" class="btn btn-hero-outline btn-lg" data-i18n="hero_btn_contact">تواصل معنا</a>
+          </div>
+        </div>
+        <div class="col-lg-5 hero-3d-card" data-aos="fade-left" data-aos-duration="900" data-aos-delay="150">
+          <div class="hero-card-inner">
+            <div class="hero-card-badge"><i class="fas fa-star"></i> 4.9 <span data-i18n="hero_rating_label">تقييم العملاء</span></div>
+            <div class="hero-card-img-wrap">
+              <img src="assets/images/travel.jpg" data-skyline-img="travel" alt="Luxury travel" class="hero-card-img">
+              <div class="hero-card-float hero-card-float-1 floating"><i class="fas fa-plane-departure"></i> <span data-i18n="dest_dubai">دبي</span></div>
+              <div class="hero-card-float hero-card-float-2 floating-delay"><i class="fas fa-umbrella-beach"></i> <span data-i18n="dest_maldives">المالديف</span></div>
+            </div>
+            <div class="hero-stats">
+              <div class="hero-stat-item"><h4>50+</h4><span data-i18n="hero_stat_dest">وجهة</span></div>
+              <div class="hero-stat-item"><h4>15K+</h4><span data-i18n="hero_stat_clients">عميل سعيد</span></div>
+              <div class="hero-stat-item"><h4>15+</h4><span data-i18n="hero_stat_years">سنوات خبرة</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#search-section" class="hero-scroll" aria-label="Scroll down">
+        <span data-i18n="hero_scroll">اكتشف المزيد</span>
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- Search Box -->
+  <section class="search-section" id="search-section">
+    <div class="container">
+      <div class="search-box" data-aos="fade-up">
+        <h4 class="text-center mb-4" data-i18n="search_title">ابحث عن رحلتك المثالية</h4>
+        <form id="search-form" class="row g-3 align-items-end">
+          <div class="col-md-3">
+            <label class="form-label" data-i18n="search_destination">الوجهة</label>
+            <select class="form-select">
+              <option data-i18n="search_select_dest">اختر الوجهة</option>
+              <option value="turkey" data-i18n="dest_turkey">تركيا</option>
+              <option value="dubai" data-i18n="dest_dubai">دبي</option>
+              <option value="paris" data-i18n="dest_paris">باريس</option>
+              <option value="maldives" data-i18n="dest_maldives">المالديف</option>
+            </select>
+          </div>
+          <div class="col-md-2">
+            <label class="form-label" data-i18n="search_departure">تاريخ المغادرة</label>
+            <input type="date" class="form-control">
+          </div>
+          <div class="col-md-2">
+            <label class="form-label" data-i18n="search_return">تاريخ العودة</label>
+            <input type="date" class="form-control">
+          </div>
+          <div class="col-md-2">
+            <label class="form-label" data-i18n="search_travelers">عدد المسافرين</label>
+            <input type="number" class="form-control" min="1" value="2">
+          </div>
+          <div class="col-md-3">
+            <button type="submit" class="btn btn-skyline w-100"><i class="fas fa-search me-2"></i><span data-i18n="search_btn">بحث</span></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Destinations Preview -->
+  <section class="gradient-bg-section" id="destinations">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="section-title" data-i18n="sec_destinations">أشهر الوجهات السياحية</h2>
+        <p class="section-subtitle" data-i18n="sec_destinations_sub">استكشف أجمل الوجهات حول العالم</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="card-3d">
+            <div class="card-img-wrap">
+              <img src="assets/images/turkey.jpg" alt="Turkey">
+              <span class="card-badge" data-i18n="from">من</span>
+            </div>
+            <div class="card-body">
+              <h5 data-i18n="dest_turkey">تركيا</h5>
+              <p class="text-muted small" data-i18n="dest_turkey_desc">استكشف إسطنبول والساحل التركي</p>
+              <div class="card-rating mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> 4.8</div>
+              <div class="card-meta"><span><i class="far fa-clock"></i> 7 <span data-i18n="days">أيام</span></span></div>
+              <div class="card-price-wrap"><span class="card-price">$899</span></div>
+              <div class="card-actions">
+                <a href="trip-details.html?id=turkey" class="btn btn-outline-skyline btn-sm" data-i18n="view_details">التفاصيل</a>
+                <a href="booking.html?dest=turkey" class="btn btn-skyline btn-sm" data-i18n="book_now">احجز</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-3d">
+            <div class="card-img-wrap">
+              <img src="assets/images/dubai.jpg" alt="Dubai">
+              <span class="card-badge">$1,299</span>
+            </div>
+            <div class="card-body">
+              <h5 data-i18n="dest_dubai">دبي</h5>
+              <p class="text-muted small" data-i18n="dest_dubai_desc">مدينة الأحلام والفخامة</p>
+              <div class="card-rating mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> 5.0</div>
+              <div class="card-meta"><span><i class="far fa-clock"></i> 5 <span data-i18n="days">أيام</span></span></div>
+              <div class="card-price-wrap"><span class="card-price">$1,299</span></div>
+              <div class="card-actions">
+                <a href="trip-details.html?id=dubai" class="btn btn-outline-skyline btn-sm" data-i18n="view_details">التفاصيل</a>
+                <a href="booking.html?dest=dubai" class="btn btn-skyline btn-sm" data-i18n="book_now">احجز</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-3d">
+            <div class="card-img-wrap">
+              <img src="assets/images/paris.jpg" alt="Paris">
+              <span class="card-badge">$1,499</span>
+            </div>
+            <div class="card-body">
+              <h5 data-i18n="dest_paris">باريس</h5>
+              <p class="text-muted small" data-i18n="dest_paris_desc">مدينة الحب والأناقة</p>
+              <div class="card-rating mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> 4.9</div>
+              <div class="card-meta"><span><i class="far fa-clock"></i> 6 <span data-i18n="days">أيام</span></span></div>
+              <div class="card-price-wrap"><span class="card-price">$1,499</span></div>
+              <div class="card-actions">
+                <a href="trip-details.html?id=paris" class="btn btn-outline-skyline btn-sm" data-i18n="view_details">التفاصيل</a>
+                <a href="booking.html?dest=paris" class="btn btn-skyline btn-sm" data-i18n="book_now">احجز</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-3d">
+            <div class="card-img-wrap">
+              <img src="assets/images/maldives.jpg" alt="Maldives">
+              <span class="card-badge">$2,199</span>
+            </div>
+            <div class="card-body">
+              <h5 data-i18n="dest_maldives">المالديف</h5>
+              <p class="text-muted small" data-i18n="dest_maldives_desc">جزر استوائية خلابة</p>
+              <div class="card-rating mb-2"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> 5.0</div>
+              <div class="card-meta"><span><i class="far fa-clock"></i> 7 <span data-i18n="days">أيام</span></span></div>
+              <div class="card-price-wrap"><span class="card-price">$2,199</span></div>
+              <div class="card-actions">
+                <a href="trip-details.html?id=maldives" class="btn btn-outline-skyline btn-sm" data-i18n="view_details">التفاصيل</a>
+                <a href="booking.html?dest=maldives" class="btn btn-skyline btn-sm" data-i18n="book_now">احجز</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-5" data-aos="fade-up">
+        <a href="destinations.html" class="btn btn-outline-skyline" data-i18n="view_all">عرض الكل</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages Preview -->
+  <section id="packages">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="section-title" data-i18n="sec_packages">الباقات والعروض</h2>
+        <p class="section-subtitle" data-i18n="sec_packages_sub">باقات سياحية متكاملة</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+          <div class="card-3d">
+            <div class="card-img-wrap"><img src="assets/images/honeymoon.jpg" alt="Honeymoon"></div>
+            <div class="card-body">
+              <h5 data-i18n="pkg_honeymoon">باقة شهر العسل</h5>
+              <p class="small text-muted"><i class="fas fa-hotel"></i> 5* Resort | <i class="fas fa-plane"></i> Business</p>
+              <p class="small"><i class="far fa-clock"></i> 10 <span data-i18n="days">أيام</span></p>
+              <ul class="package-features">
+                <li><i class="fas fa-check"></i> <span data-i18n="pkg_includes">يشمل</span> VIP Transfer</li>
+                <li><i class="fas fa-check"></i> Breakfast & Dinner</li>
+              </ul>
+              <div class="card-price-wrap"><span class="card-price">$3,499</span></div>
+              <div class="card-actions">
+                <a href="trip-details.html?id=honeymoon" class="btn btn-outline-skyline btn-sm" data-i18n="view_details">التفاصيل</a>
+                <a href="booking.html?dest=maldives" class="btn btn-gold btn-sm" data-i18n="book_now">احجز</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="card-3d">
+            <div class="card-img-wrap"><img src="assets/images/family.jpg" alt="Family"></div>
+            <div class="card-body">
+              <h5 data-i18n="pkg_family">باقة العائلة</h5>
+              <p class="small text-muted"><i class="fas fa-hotel"></i> 4* Hotel | <i class="fas fa-plane"></i> Economy</p>
+              <p class="small"><i class="far fa-clock"></i> 7 <span data-i18n="days">أيام</span></p>
+              <ul class="package-features">
+                <li><i class="fas fa-check"></i> Kids Activities</li>
+                <li><i class="fas fa-check"></i> All Inclusive</li>
+              </ul>
+              <div class="card-price-wrap"><span class="card-price">$1,899</span></div>
+              <div class="card-actions">
+                <a href="trip-details.html?id=family" class="btn btn-outline-skyline btn-sm" data-i18n="view_details">التفاصيل</a>
+                <a href="booking.html?dest=dubai" class="btn btn-gold btn-sm" data-i18n="book_now">احجز</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="card-3d">
+            <div class="card-img-wrap"><img src="assets/images/adventure.jpg" alt="Adventure"></div>
+            <div class="card-body">
+              <h5 data-i18n="pkg_adventure">باقة المغامرة</h5>
+              <p class="small text-muted"><i class="fas fa-hotel"></i> Boutique | <i class="fas fa-plane"></i> Economy</p>
+              <p class="small"><i class="far fa-clock"></i> 14 <span data-i18n="days">أيام</span></p>
+              <ul class="package-features">
+                <li><i class="fas fa-check"></i> Guided Tours</li>
+                <li><i class="fas fa-check"></i> Adventure Sports</li>
+              </ul>
+              <div class="card-price-wrap"><span class="card-price">$2,299</span></div>
+              <div class="card-actions">
+                <a href="trip-details.html?id=adventure" class="btn btn-outline-skyline btn-sm" data-i18n="view_details">التفاصيل</a>
+                <a href="booking.html?dest=thailand" class="btn btn-gold btn-sm" data-i18n="book_now">احجز</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-5"><a href="packages.html" class="btn btn-outline-skyline" data-i18n="view_all">عرض الكل</a></div>
+    </div>
+  </section>
+
+  <!-- Services Preview -->
+  <section class="gradient-bg-section" id="services">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="section-title" data-i18n="sec_services">خدماتنا</h2>
+        <p class="section-subtitle" data-i18n="sec_services_sub">خدمات سفر شاملة</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-6 col-md-3" data-aos="flip-left"><div class="service-card"><div class="service-icon"><i class="fas fa-plane"></i></div><h6 data-i18n="svc_flights">حجز الطيران</h6><p class="small text-muted" data-i18n="svc_flights_desc">أفضل الأسعار</p></div></div>
+        <div class="col-6 col-md-3" data-aos="flip-left" data-aos-delay="100"><div class="service-card"><div class="service-icon"><i class="fas fa-hotel"></i></div><h6 data-i18n="svc_hotels">حجز الفنادق</h6><p class="small text-muted" data-i18n="svc_hotels_desc">فنادق فاخرة</p></div></div>
+        <div class="col-6 col-md-3" data-aos="flip-left" data-aos-delay="200"><div class="service-card"><div class="service-icon"><i class="fas fa-car"></i></div><h6 data-i18n="svc_cars">تأجير سيارات</h6><p class="small text-muted" data-i18n="svc_cars_desc">سيارات حديثة</p></div></div>
+        <div class="col-6 col-md-3" data-aos="flip-left" data-aos-delay="300"><div class="service-card"><div class="service-icon"><i class="fas fa-ship"></i></div><h6 data-i18n="svc_cruise">رحلات بحرية</h6><p class="small text-muted" data-i18n="svc_cruise_desc">رحلات فاخرة</p></div></div>
+      </div>
+      <div class="text-center mt-5"><a href="services.html" class="btn btn-outline-skyline" data-i18n="view_all">عرض الكل</a></div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="section-title" data-i18n="sec_testimonials">آراء عملائنا</h2>
+        <p class="section-subtitle" data-i18n="sec_testimonials_sub">ماذا يقول عملاؤنا</p>
+      </div>
+      <div class="swiper testimonials-swiper" data-aos="fade-up">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <img src="assets/images/client1.jpg" data-skyline-img="client1" alt="Client" class="testimonial-avatar">
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="testimonial-text" data-i18n="test1_text">تجربة رائعة!</p>
+              <h6 class="testimonial-author" data-i18n="test1_name">أحمد محمد</h6>
+              <span class="testimonial-country" data-i18n="test1_country">الإمارات</span>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <img src="assets/images/client2.jpg" data-skyline-img="client2" alt="Client" class="testimonial-avatar">
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="testimonial-text" data-i18n="test2_text">أفضل شركة سياحة</p>
+              <h6 class="testimonial-author" data-i18n="test2_name">سارة العلي</h6>
+              <span class="testimonial-country" data-i18n="test2_country">السعودية</span>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <img src="assets/images/client3.jpg" data-skyline-img="client3" alt="Client" class="testimonial-avatar">
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+              <p class="testimonial-text" data-i18n="test3_text">رحلة باريس كانت حلم</p>
+              <h6 class="testimonial-author" data-i18n="test3_name">John Smith</h6>
+              <span class="testimonial-country" data-i18n="test3_country">UK</span>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination mt-4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-4" data-aos="fade-up">
+        <h2 class="section-title" data-i18n="sec_partners">شركاؤنا</h2>
+        <p class="section-subtitle" data-i18n="sec_partners_sub">شركاء موثوقون</p>
+      </div>
+      <div class="partners-icons" data-aos="fade-up">
+        <div class="partner-icon-card"><i class="fas fa-plane"></i><span>Emirates</span></div>
+        <div class="partner-icon-card"><i class="fas fa-plane-departure"></i><span>Qatar Airways</span></div>
+        <div class="partner-icon-card"><i class="fas fa-hotel"></i><span>Hilton</span></div>
+        <div class="partner-icon-card"><i class="fas fa-building"></i><span>Marriott</span></div>
+        <div class="partner-icon-card"><i class="fas fa-globe"></i><span>Booking.com</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="pb-5">
+    <div class="container">
+      <div class="newsletter-section text-center" data-aos="zoom-in">
+        <h3 data-i18n="sec_newsletter">اشترك في نشرتنا</h3>
+        <p class="mb-4" data-i18n="sec_newsletter_sub">احصل على أحدث العروض</p>
+        <form id="newsletter-form" class="row justify-content-center newsletter-form">
+          <div class="col-md-6">
+            <div class="input-group">
+              <input type="email" class="form-control" required data-i18n-placeholder="newsletter_placeholder" placeholder="أدخل بريدك">
+              <button type="submit" class="btn btn-gold" data-i18n="newsletter_btn">اشترك</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <h2 class="section-title" data-i18n="sec_faq">الأسئلة الشائعة</h2>
+        <p class="section-subtitle" data-i18n="sec_faq_sub">إجابات سريعة</p>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8" data-aos="fade-up">
+          <div class="accordion accordion-skyline" id="faqAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" data-i18n="faq1_q">كيف يمكنني الحجز؟</button></h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body" data-i18n="faq1_a">يمكنك الحجز عبر الموقع.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" data-i18n="faq2_q">طرق الدفع؟</button></h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body" data-i18n="faq2_a">نقبل جميع البطاقات.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" data-i18n="faq3_q">إلغاء الحجز؟</button></h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body" data-i18n="faq3_a">سياسة الإلغاء تختلف.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" data-i18n="faq4_q">تأمين السفر؟</button></h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body" data-i18n="faq4_a">نعم نوفر تأمين شامل.</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-skyline">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h5>Sky<span class="text-gold">Line</span> Travel</h5>
+          <p data-i18n="footer_about_text">شريكك الموثوق في السفر</p>
+          <div class="footer-social mt-3">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5 data-i18n="footer_links">روابط سريعة</h5>
+          <a href="index.html" data-i18n="nav_home">الرئيسية</a>
+          <a href="destinations.html" data-i18n="nav_destinations">الوجهات</a>
+          <a href="packages.html" data-i18n="nav_packages">الباقات</a>
+          <a href="booking.html" data-i18n="nav_booking">الحجز</a>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>&nbsp;</h5>
+          <a href="services.html" data-i18n="nav_services">الخدمات</a>
+          <a href="gallery.html" data-i18n="nav_gallery">المعرض</a>
+          <a href="blog.html" data-i18n="nav_blog">المدونة</a>
+          <a href="contact.html" data-i18n="nav_contact">تواصل</a>
+        </div>
+        <div class="col-lg-4">
+          <h5 data-i18n="footer_contact">تواصل</h5>
+          <p><i class="fas fa-map-marker-alt me-2"></i><span data-i18n="contact_address">الرياض</span></p>
+          <p><i class="fas fa-phone me-2"></i><span data-i18n="contact_phone">+966 50 123 4567</span></p>
+          <p><i class="fas fa-envelope me-2"></i><span data-i18n="contact_email">info@skylinetravel.com</span></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer_rights">جميع الحقوق محفوظة © 2026 SkyLine Travel</p>
+        <p class="footer-credit"><span data-i18n="footer_designed_by">صمم بواسطة</span> <a href="https://taninss.com/" class="footer-credit-brand" title="Digital Dragon" target="_blank" rel="noopener noreferrer">Digital Dragon</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top & WhatsApp -->
+  <button id="scroll-top" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+  <a href="https://wa.me/966501234567" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="js/images-config.js"></script>
+  <script src="js/apply-images.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
